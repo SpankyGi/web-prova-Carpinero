@@ -1,0 +1,8 @@
+{
+  "name": "Miguel Carpintero - Reformes i Construcció Premium",
+  "description": "Redisseny d'alta gamma per a l'empresa de construcció Miguel Carpintero, incloent un chatbot amb IA per a la captació de leads.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
